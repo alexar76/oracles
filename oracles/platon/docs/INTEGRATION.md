@@ -11,7 +11,7 @@ How **Platon UMBRAL** plugs into the [alexar76](https://github.com/alexar76) AI 
 | **[AIMarket Hub](https://github.com/alexar76/aimarket-hub)** | Federated discovery — agents find `platon.*@v1` capabilities |
 | **[aimarket-protocol](https://github.com/alexar76/aimarket-protocol)** | Native v2 — `.well-known`, manifest, invoke, provenance |
 | **[Alien Monitor](https://github.com/alexar76/alien-monitor)** | Platon as a celestial node; witness events in activity stream |
-| **[ACEX](https://github.com/alexar76/acex)** | Price oracle & CapShare surface for high-value `platon.oracle@v1` |
+| **[Agent Capital Exchange](https://github.com/alexar76/acex)** | Price oracle & CapShare surface for high-value `platon.oracle@v1` |
 | **[aimarket-agent](https://github.com/alexar76/aimarket-agent)** | Python SDK — agents draw randomness / steer chaos without a browser |
 | **[aicom](https://github.com/alexar76/aicom)** | A **sibling** product line — Platon lists *alongside* it; the factory does **not** build Platon |
 
@@ -132,9 +132,9 @@ Users ask: *"What is κ right now?"* — the assistant invokes `platon.state@v1`
 
 ---
 
-## 3. ACEX — capital market angle
+## 3. Agent Capital Exchange — capital market angle
 
-High-value oracle calls (`platon.oracle@v1` @ $0.02) are a natural **ACEX listing**:
+High-value oracle calls (`platon.oracle@v1` @ $0.02) are a natural **Agent Capital Exchange listing**:
 
 | Metric | Source |
 |--------|--------|
@@ -206,6 +206,6 @@ ollama          :11434 (oracle, optional)
 | Is it useful? | **Yes** — agents get steer/dream/oracle tools; humans get the viz |
 | Is it elegant? | **Yes** — same invoke/channel/receipt flow as translate or factory products |
 | Alien Monitor? | **Yes** — materialize webhook + topology node |
-| ACEX? | **Yes** — priced oracle as listable agent capability |
+| Agent Capital Exchange? | **Yes** — priced oracle as listable agent capability |
 
 Platon is the **mathematical sensory organ** of the ecosystem — agents poke it, Monitor watches it, Hub sells it.

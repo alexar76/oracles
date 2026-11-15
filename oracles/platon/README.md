@@ -115,7 +115,7 @@ curl -X POST http://localhost:9200/ai-market/v2/invoke \
 PLATON_TESTING=1 python scripts/register_with_hub.py            # -> modelmarket.dev
 ```
 
-Final federation is hub-pull: the **hub operator** sets `AIMARKET_ADMIN_TOKEN` and adds Platon's `well_known_url` to the seed list, then the crawler pins our `signer_public_key`. Our manifest already verifies against the hub's 4-field canonical. See [docs/INTEGRATION.md](docs/INTEGRATION.md) for Alien Monitor, Hub federation, and ACEX placement.
+Final federation is hub-pull: the **hub operator** sets `AIMARKET_ADMIN_TOKEN` and adds Platon's `well_known_url` to the seed list, then the crawler pins our `signer_public_key`. Our manifest already verifies against the hub's 4-field canonical. See [docs/INTEGRATION.md](docs/INTEGRATION.md) for Alien Monitor, Hub federation, and Agent Capital Exchange placement.
 
 ---
 

@@ -102,7 +102,7 @@ So DREAM is a **trained-and-evaluated linear model** with a quantified training 
 | **Alien Monitor** | Receives bifurcation events via webhook; renders Platon as a live celestial node. |
 | **ai-service-mesh** | A consumer: mesh nodes draw verifiable randomness / oracle signals from Platon. |
 | **AI-Factory (aicom)** | A **sibling** product line, *not* Platon's producer. Platon is built and deployed independently. |
-| **ACEX** | Could list Platon's measured invocation metrics; Platon emits real (measured) latency/success, not hardcoded numbers. |
+| **Agent Capital Exchange** | Could list Platon's measured invocation metrics; Platon emits real (measured) latency/success, not hardcoded numbers. |
 
 ---
 
