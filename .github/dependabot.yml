@@ -11,6 +11,9 @@ updates:
     interval: weekly
     day: monday
   open-pull-requests-limit: 0
+  exclude-paths:
+  - docs/evidence/**
+  - artifacts/**
   groups:
     npm-security:
       applies-to: security-updates
