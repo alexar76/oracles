@@ -563,7 +563,7 @@ async def ai_market_invoke(req: InvokeRequest, request: Request) -> dict[str, An
             )
         return {"ok": True, **result}
     except ValueError as exc:
-        return {"ok": False, "error": str(exc)}
+        return {"ok": False, "error": "invalid invoke request"}
 
 
 @app.websocket("/ws")
