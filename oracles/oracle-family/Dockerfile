@@ -35,7 +35,7 @@ RUN pip install --no-cache-dir --upgrade pip setuptools
 
 # numpy (lattice) + httpx (Platon federation proxy) — explicit runtime deps.
 RUN pip install --no-cache-dir numpy httpx \
- && pip install --no-cache-dir \
+ && pip install --no-cache-dir --constraint /app/core/constraints.txt \
       -e "/app/core[pqc]" \
       -e /app/chronos -e /app/lattice -e /app/murmuration \
       -e /app/lumen -e /app/colony -e /app/turing \

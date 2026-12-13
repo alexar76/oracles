@@ -5,7 +5,7 @@ WORKDIR /app
 COPY core /app/core
 COPY oracles/chronos /app/chronos
 
-RUN pip install --no-cache-dir -e "/app/core[pqc]" -e /app/chronos
+RUN pip install --no-cache-dir --constraint /app/core/constraints.txt -e "/app/core[pqc]" -e /app/chronos
 
 EXPOSE 9300
 # Not root: a public oracle. uid 10001 owns only what it writes (/app/data).
